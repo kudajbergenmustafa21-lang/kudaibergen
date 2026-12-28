@@ -1,0 +1,2 @@
+# kudaibergen
+Game my
